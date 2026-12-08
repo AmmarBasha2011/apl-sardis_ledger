@@ -1,0 +1,20 @@
+{
+  "name": "sardis_ledger",
+  "package": "sardis-ledger",
+  "version": "1.0.0",
+  "title": "مكتبة sardis_ledger للغة APL",
+  "description": "مكتبة sardis_ledger للغة APL. كلمات عربية للغة APL تلف حزمة sardis_ledger.",
+  "entry": "sardis_ledger_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sardis-ledger"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sardis_ledger"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sardis_ledger"
+}
