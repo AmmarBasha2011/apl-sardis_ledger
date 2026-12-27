@@ -3,12 +3,13 @@
   "package": "sardis-ledger",
   "version": "1.0.0",
   "title": "مكتبة sardis_ledger للغة APL",
-  "description": "مكتبة sardis_ledger للغة APL. كلمات عربية للغة APL تلف حزمة sardis_ledger.",
+  "description": "مكتبة sardis_ledger للغة APL. كلمات عربية للغة APL تلف حزمة sardis_ledger. httpx (~71 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
   "entry": "sardis_ledger_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "sardis-ledger"
+    "sardis-ledger",
+    "httpx"
   ],
   "libraries": [],
   "keywords": [
